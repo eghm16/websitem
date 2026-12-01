@@ -4,253 +4,271 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kişisel Web Portfolyo</title>
+    <title>Mağaza | Giyim Koleksiyonu</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <style>
         body {
-            margin: 0;
-            font-family: Arial, sans-serif;
+            padding-top: 56px;
         }
 
-        header {
-            background-color: #0d6efd;
-            color: white;
-            padding: 60px 0;
+        .carousel-item {
+            height: 450px;
         }
 
-        header img {
+        .carousel-item img {
             width: 100%;
-            border-radius: 10px;
-        }
-
-        section {
-            padding: 50px 0;
-        }
-
-        .kart {
             height: 100%;
-            border: none;
-            box-shadow: 0 2px 8px #ddd;
+            object-fit: cover;
+            filter: brightness(60%);
         }
 
-        footer {
-            background-color: #212529;
-            color: white;
-            padding: 25px 0;
+        .carousel-caption {
+            bottom: 20%;
         }
 
-        footer a {
-            color: white;
-            text-decoration: none;
-            margin-left: 15px;
+        .popular {
+            border: 2px solid #212529;
         }
     </style>
 </head>
 
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<nav class="navbar navbar-dark bg-dark fixed-top navbar-expand-lg">
     <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Mağaza</a>
 
-        <a class="navbar-brand" href="#">Portfolyo</a>
-
-        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
             <span class="navbar-toggler-icon"></span>
         </button>
 
         <div class="collapse navbar-collapse" id="menu">
             <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="#anasayfa">Giriş</a></li>
-                <li class="nav-item"><a class="nav-link" href="#hakkimda">Hakkımda</a></li>
-                <li class="nav-item"><a class="nav-link" href="#projeler">Projelerim</a></li>
-                <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+                <li class="nav-item"><a class="nav-link" href="#ozellikler">Özellikler</a></li>
+                <li class="nav-item"><a class="nav-link" href="#fiyatlar">Fiyatlar</a></li>
+                <li class="nav-item"><a class="nav-link" href="#karsilastirma">Karşılaştırma</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sss">SSS</a></li>
             </ul>
         </div>
-
     </div>
 </nav>
 
-<header id="anasayfa">
-    <div class="container">
-        <div class="row align-items-center">
+<div id="slider" class="carousel slide" data-bs-ride="carousel">
 
-            <div class="col-md-7">
-                <h1>Merhaba, Ben Bir Web Geliştiriciyim</h1>
+    <div class="carousel-inner">
 
-                <p>
-                    Web tasarımı ve yazılım ile ilgileniyorum.
-                    Kullanışlı ve güzel web siteleri yapmayı seviyorum.
-                </p>
-
-                <a href="#projeler" class="btn btn-light">Projelerim</a>
-                <a href="#iletisim" class="btn btn-outline-light">İletişim</a>
+        <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80" alt="Giyim mağazası">
+            <div class="carousel-caption">
+                <h1>Tarzını Kendin Yarat</h1>
+                <p>Yeni sezon kıyafetlerimizi keşfet.</p>
+                <a href="#fiyatlar" class="btn btn-light">Ürünlere Bak</a>
             </div>
-
-            <div class="col-md-5 mt-4 mt-md-0">
-                <img src="img/images.jpg" alt="Tanıtım görseli">
-            </div>
-
-        </div>
-    </div>
-</header>
-
-<section id="hakkimda" class="bg-light">
-
-    <div class="container">
-
-        <div class="text-center mb-4">
-            <h2>Hakkımda</h2>
-            <p>Kendimi ve yaptığım işleri geliştirmeye çalışıyorum.</p>
         </div>
 
-        <div class="row g-3">
-
-            <div class="col-md-4">
-                <div class="card kart p-3">
-                    <div class="card-body">
-                        <h5>Web Tasarımı</h5>
-                        <p>Telefon ve bilgisayarlarda düzgün görünen web siteleri tasarlarım.</p>
-                    </div>
-                </div>
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1600&q=80" alt="Yeni sezon kıyafetler">
+            <div class="carousel-caption">
+                <h2>Rahat ve Şık</h2>
+                <p>Her gün giyebileceğin rahat kıyafetler.</p>
+                <a href="#ozellikler" class="btn btn-light">Detayları Gör</a>
             </div>
-
-            <div class="col-md-4">
-                <div class="card kart p-3">
-                    <div class="card-body">
-                        <h5>Yazılım</h5>
-                        <p>HTML, CSS ve Bootstrap kullanarak web sayfaları oluştururum.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card kart p-3">
-                    <div class="card-body">
-                        <h5>Kullanıcı Deneyimi</h5>
-                        <p>İnsanların kolayca kullanabileceği basit tasarımlar yapmaya çalışırım.</p>
-                    </div>
-                </div>
-            </div>
-
         </div>
+
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80" alt="Kıyafet kombinleri">
+            <div class="carousel-caption">
+                <h2>Yeni Kombinler</h2>
+                <p>Tarzına uygun parçalar burada.</p>
+                <a href="#fiyatlar" class="btn btn-light">İncele</a>
+            </div>
+        </div>
+
     </div>
 
+    <button class="carousel-control-prev" type="button"
+        data-bs-target="#slider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+        data-bs-target="#slider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+<section id="ozellikler" class="container py-5">
+
+    <div class="text-center mb-4">
+        <h2>Neden Biz?</h2>
+        <p class="text-muted">Kıyafetlerimizde kaliteye önem veriyoruz.</p>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card p-3 h-100">
+                <h4>🧵 Kaliteli Kumaş</h4>
+                <p>Rahat ve uzun süre kullanabileceğin kumaşlar.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3 h-100">
+                <h4>✂️ Rahat Kesim</h4>
+                <p>Günlük kullanım için rahat modeller.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3 h-100">
+                <h4>🌿 Doğal Ürünler</h4>
+                <p>Cilt dostu kumaşlar kullanmaya dikkat ediyoruz.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3 h-100">
+                <h4>🎨 Güzel Renkler</h4>
+                <p>Birçok farklı renk seçeneği sunuyoruz.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3 h-100">
+                <h4>📦 Hızlı Kargo</h4>
+                <p>Siparişlerini en kısa sürede gönderiyoruz.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3 h-100">
+                <h4>🛡️ Güvenli Alışveriş</h4>
+                <p>Kolay iade ve değişim imkanı sunuyoruz.</p>
+            </div>
+        </div>
+
+    </div>
 </section>
 
-<section id="projeler">
+<section id="fiyatlar" class="bg-light py-5">
 
     <div class="container">
 
         <div class="text-center mb-4">
-            <h2>Projelerim</h2>
-            <p>Üzerinde çalıştığım bazı projeler.</p>
+            <h2>Kombin Paketleri</h2>
+            <p>İhtiyacına uygun paketi seç.</p>
         </div>
 
         <div class="row g-4">
 
             <div class="col-md-4">
-                <div class="card kart">
-                    <img src="https://placehold.co/600x350/0d6efd/ffffff?text=Proje+1" class="card-img-top" alt="Proje 1">
-
+                <div class="card h-100 p-3">
                     <div class="card-body">
-                        <h5>E-Ticaret Sitesi</h5>
-                        <p>Ürünlerin ve siparişlerin takip edilebildiği bir proje.</p>
-                        <span class="badge bg-success">Tamamlandı</span>
+                        <h4>Başlangıç Paketi</h4>
+                        <h2 class="my-4">₺1.290</h2>
+
+                        <p>✓ 2 T-Shirt</p>
+                        <p>✓ 1 Pantolon</p>
+                        <p>✓ Standart Kargo</p>
+
+                        <a href="#" class="btn btn-outline-dark w-100">Satın Al</a>
                     </div>
                 </div>
             </div>
 
             <div class="col-md-4">
-                <div class="card kart">
-                    <img src="https://placehold.co/600x350/198754/ffffff?text=Proje+2" class="card-img-top" alt="Proje 2">
-
+                <div class="card h-100 p-3 popular">
                     <div class="card-body">
-                        <h5>Görev Takip Uygulaması</h5>
-                        <p>Günlük görevleri düzenlemek için hazırlanan bir uygulama.</p>
-                        <span class="badge bg-warning">Devam Ediyor</span>
+                        <span class="badge bg-dark">Popüler</span>
+                        <h4 class="mt-2">Şehir Stil Paketi</h4>
+                        <h2 class="my-4">₺2.490</h2>
+
+                        <p>✓ 1 Hoodie</p>
+                        <p>✓ 2 T-Shirt</p>
+                        <p>✓ 1 Pantolon</p>
+                        <p>✓ Ücretsiz Kargo</p>
+
+                        <a href="#" class="btn btn-dark w-100">Satın Al</a>
                     </div>
                 </div>
             </div>
 
             <div class="col-md-4">
-                <div class="card kart">
-                    <img src="https://placehold.co/600x350/212529/ffffff?text=Proje+3" class="card-img-top" alt="Proje 3">
-
+                <div class="card h-100 p-3">
                     <div class="card-body">
-                        <h5>Raporlama Sayfası</h5>
-                        <p>Bilgilerin ve istatistiklerin gösterildiği basit bir sayfa.</p>
-                        <span class="badge bg-info">Geliştiriliyor</span>
+                        <h4>Gardırop Paketi</h4>
+                        <h2 class="my-4">₺3.890</h2>
+
+                        <p>✓ 1 Ceket</p>
+                        <p>✓ 2 Sweatshirt</p>
+                        <p>✓ 2 Pantolon</p>
+                        <p>✓ 2 T-Shirt</p>
+
+                        <a href="#" class="btn btn-outline-dark w-100">Satın Al</a>
                     </div>
                 </div>
             </div>
 
         </div>
     </div>
-
 </section>
 
-<section id="iletisim" class="bg-light">
+<section id="karsilastirma" class="container py-5">
 
-    <div class="container">
+    <h2 class="text-center mb-4">Paketleri Karşılaştır</h2>
 
-        <div class="text-center mb-4">
-            <h2>İletişim</h2>
-            <p>Bana aşağıdaki formdan ulaşabilirsiniz.</p>
-        </div>
+    <div class="table-responsive">
+        <table class="table table-bordered text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Özellik</th>
+                    <th>Başlangıç</th>
+                    <th>Şehir Stil</th>
+                    <th>Gardırop</th>
+                </tr>
+            </thead>
 
-        <div class="row justify-content-center">
-            <div class="col-md-8">
+            <tbody>
+                <tr>
+                    <td>Ürün Sayısı</td>
+                    <td>3</td>
+                    <td>4</td>
+                    <td>7</td>
+                </tr>
 
-                <div class="card p-4 border-0 shadow-sm">
+                <tr>
+                    <td>Kargo</td>
+                    <td>Ücretli</td>
+                    <td>Ücretsiz</td>
+                    <td>Ücretsiz</td>
+                </tr>
 
-                    <form>
-
-                        <label class="form-label">Ad Soyad</label>
-                        <input type="text" class="form-control mb-3" placeholder="Adınız Soyadınız" required>
-
-                        <label class="form-label">E-posta</label>
-                        <input type="email" class="form-control mb-3" placeholder="E-posta adresiniz" required>
-
-                        <label class="form-label">Konu</label>
-                        <input type="text" class="form-control mb-3" placeholder="Mesaj konusu" required>
-
-                        <label class="form-label">Mesajınız</label>
-                        <textarea class="form-control mb-3" rows="4" placeholder="Mesajınızı yazın" required></textarea>
-
-                        <button type="submit" class="btn btn-primary">Gönder</button>
-
-                    </form>
-
-                </div>
-
-            </div>
-        </div>
-
+                <tr>
+                    <td>İade Süresi</td>
+                    <td>14 Gün</td>
+                    <td>14 Gün</td>
+                    <td>30 Gün</td>
+                </tr>
+            </tbody>
+        </table>
     </div>
 
 </section>
 
-<footer>
-    <div class="container">
 
-        <div class="row align-items-center">
 
-            <div class="col-md-6 text-center text-md-start">
-                <p class="mb-0">Portfolyo - Tüm hakları saklıdır.</p>
-            </div>
+<footer class="bg-dark text-white text-center py-4">
 
-            <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
-                <a href="#anasayfa">Giriş</a>
-                <a href="#hakkimda">Hakkımda</a>
-                <a href="#projeler">Projeler</a>
-                <a href="#iletisim">İletişim</a>
-            </div>
+    <h4>VELOURA</h4>
+    <p>Tarzını yansıtan kıyafetler.</p>
+    <p>E-posta: destek@veloura-ornek.com</p>
+    <p class="mb-0">© 2026 VELOURA - Tüm hakları saklıdır.</p>
 
-        </div>
-
-    </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
